@@ -12,4 +12,5 @@
 - [Tund 7 - Töö failidega](https://github.com/mariasmolina/TARgv24_Python/tree/master/7.%20Tund%20(T%C3%B6%C3%B6%20failidega))
 - [Tund 8 - Sõnastikud](https://github.com/mariasmolina/TARgv24_Python/tree/master/8.%20Tund%20(S%C3%B5nastikud))
 
+
 ![](https://www.aalpha.net/wp-content/uploads/2019/10/Python-programming-india.jpg)
