@@ -13,6 +13,7 @@
 - [Tund 8 - Sõnastikud](https://github.com/mariasmolina/TARgv24_Python/tree/master/8.%20Tund%20(S%C3%B5nastikud))
 
 ## Teema Listid
-- [Peamised funktsioonid ja meetodid](https://github.com/mariasmolina/TARgv24_Python/tree/master/8.%20Tund%20(S%C3%B5nastikud))
+- [Peamised funktsioonid ja meetodid](https://github.com/mariasmolina/TARgv24_Python/wiki/Listid)
+
 
 ![](https://www.aalpha.net/wp-content/uploads/2019/10/Python-programming-india.jpg)
